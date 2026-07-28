@@ -1,0 +1,101 @@
+{
+  "actions": [
+    {
+      "id": "A-1",
+      "what": "Publish the integration contract for the partner API",
+      "owner": "Alex Chen",
+      "due": "2026-06-30",
+      "status": "open",
+      "meeting": "Partner sync",
+      "blocks": ["A-2", "A-3"],
+      "attendees_waiting": 3
+    },
+    {
+      "id": "A-2",
+      "what": "Build the partner sandbox environment",
+      "owner": "Dana Reed",
+      "due": "2026-08-14",
+      "status": "open",
+      "meeting": "Partner sync",
+      "waiting_on": ["A-1"],
+      "blocks": ["A-4"]
+    },
+    {
+      "id": "A-3",
+      "what": "Draft the partner onboarding guide",
+      "owner": "Priya Nair",
+      "due": "2026-08-20",
+      "status": "open",
+      "waiting_on": ["A-1"]
+    },
+    {
+      "id": "A-4",
+      "what": "Run the end-to-end integration test",
+      "owner": "Dana Reed",
+      "due": "2026-08-28",
+      "status": "open",
+      "waiting_on": ["A-2"]
+    },
+    {
+      "id": "A-5",
+      "what": "Update the pricing appendix",
+      "owner": "Alex Chen",
+      "due": "2026-07-05",
+      "status": "open",
+      "meeting": "Commercial review"
+    },
+    {
+      "id": "A-6",
+      "what": "Decide the support model for partner-reported incidents",
+      "due": "2026-07-10",
+      "status": "open",
+      "meeting": "Partner sync",
+      "carried_over": 4
+    },
+    {
+      "id": "A-7",
+      "what": "Tidy up the shared drive",
+      "owner": "Alex Chen",
+      "status": "open"
+    },
+    {
+      "id": "A-8",
+      "what": "Confirm the legal review window",
+      "owner": "Alex Chen",
+      "due": "2026-07-02",
+      "status": "open",
+      "waiting_on": ["A-99"]
+    },
+    {
+      "id": "A-9",
+      "what": "Reconcile the telemetry schema with the partner feed",
+      "owner": "Sam Ortiz",
+      "due": "2026-07-14",
+      "status": "open",
+      "blocks": ["A-10"]
+    },
+    {
+      "id": "A-10",
+      "what": "Sign off the telemetry dashboard",
+      "owner": "Sam Ortiz",
+      "due": "2026-07-20",
+      "status": "open",
+      "blocks": ["A-9"]
+    },
+    {
+      "id": "A-11",
+      "what": "Send the revised statement of work",
+      "owner": "Alex Chen",
+      "due": "2026-07-08",
+      "status": "open"
+    },
+    {
+      "id": "A-12",
+      "what": "Archive the old partner portal",
+      "owner": "Dana Reed",
+      "due": "2026-07-01",
+      "status": "done",
+      "waiting_on": ["A-9"]
+    }
+  ]
+}

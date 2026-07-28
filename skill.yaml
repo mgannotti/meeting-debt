@@ -1,0 +1,28 @@
+slug: meeting-debt
+title: Meeting Debt
+summary: Rank overdue action items by how much other work is blocked behind them.
+version: 1.0.0
+public_safe: true
+type: skill
+category: agent-operations
+preview: screenshots/preview.png
+
+author:
+  alias: mgann
+  name: Michael Gannotti
+  role: SE
+  discipline: Principal Solution Engineer
+  segment: Any
+  ou: Scout AgentOps
+
+roles: [Any]
+purpose: [productivity, metrics]
+personas: [technical]
+outputs: [markdown, html-dashboard, json]
+requires: [python]
+setup: setup.md
+tags: [action-items, overdue, blast-radius, follow-up]
+capabilities: [reads-files, writes-files, shell]
+network_required: false
+cloud_writes: false
+source_pack: scout-meetingops-kit

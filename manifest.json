@@ -1,0 +1,33 @@
+{
+  "cloud_writes": false,
+  "description": "Rank overdue action items by how much other work is blocked behind them.",
+  "distribution": "standalone",
+  "engine": "scripts/meeting_debt.py",
+  "entrypoint": "SKILL.md",
+  "exit_codes": {
+    "0": "pass",
+    "1": "review",
+    "2": "block",
+    "3": "evidence error"
+  },
+  "input": "Action items (JSON) across meetings, with owners, due dates, and blockers.",
+  "name": "meeting-debt",
+  "network_required": false,
+  "outputs": [
+    "meeting-debt.json",
+    "meeting-debt.md",
+    "meeting-debt.html"
+  ],
+  "runtime": {
+    "python": ">=3.10",
+    "third_party_packages": []
+  },
+  "schemas": {
+    "output": "references/report-schema.json"
+  },
+  "sends_messages": false,
+  "source_pack": "scout-meetingops-kit",
+  "template": "templates/actions.example.json",
+  "tests": "tests/test_meeting_debt.py",
+  "version": "1.0.0"
+}
